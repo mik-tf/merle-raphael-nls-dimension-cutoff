@@ -1,0 +1,8 @@
+d=3 ground state: u(0)=Q(0)^(4/d) in [0x1.b08ceb91e3183p+2, 0x1.b08ceb91e35c8p+2] ~ 6.75860108610903, width 9.71e-13
+  L1 l=0: R=45.375, zeros of phi: [0,R] <= 1, tail <= 1; K11=[-0.15031012,-0.15031012] K12=[0.87395365,0.87395367] K22=[-21.188664,-21.188663] det=[2.4210754,2.4210755] ratio K11 1.4e+08 det 1.8e+07  OK
+  L1 l=1: R=45.375, zeros of phi: [0,R] <= 1, tail <= 0; K = [-0.63409454,-0.63409452] |K|/width 2.5e+07  OK
+  L1 l=2: R=45.375, zeros of phi: [0,R] <= 0, tail <= 0; index 0, form >= 0  OK
+  L2 l=0: R=45.375, zeros of phi: [0,R] <= 1, tail <= 0; K11=[0.17295951,0.17295954] K12=[-0.84852014,-0.84852012] K22=[2.3069636,2.3069638] det=[-0.32097513,-0.32097499] K(al,1)=[-1.8557819,-1.8557808] al=4.906 ratio 1.7e+06  OK
+  L2 l=1: R=45.375, zeros of phi: [0,R] <= 0, tail <= 0; index 0, form >= 0  OK
+  L2 l=2: R=45.375, zeros of phi: [0,R] <= 0, tail <= 0; index 0, form >= 0  OK
+CERTIFIED d=3: Spectral Property holds with delta = 0x1.0624dd2f1a9fbp-10 ~ 0.001 (l >= 3 follows from l = 2)

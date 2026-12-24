@@ -1,0 +1,5 @@
+D0=60 l=2: E(D0) in [0.792848, 0.797989], s_bar = 0.630638, window a in [516,828]/1024
+  model eigenvalue 1 at d=D0: -0.016048 (floating point, only used to choose h)
+  e in [0.000000, 0.000065]: pivot1 [-0.011961, -0.011395]
+  e in [0.016602, 0.016667]: pivot1 [-0.0022387, -0.0017996]
+  CERTIFIED for all d >= 60: L1 on degree l=2 has at least 1 negative direction(s) with compact support; smallest |pivot|/width 4.1

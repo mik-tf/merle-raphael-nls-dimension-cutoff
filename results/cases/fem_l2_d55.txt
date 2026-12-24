@@ -1,0 +1,4 @@
+d=55 ground state: u(0)=Q(0)^(4/d) in [0x1.b85fc6dfe0e11p+6, 0x1.b85fc6e02b32p+6] ~ 110.093532083607, width 4.33e-09
+  grid: r = 1/8 .. 11.9375, 795 free nodes, p width at the end 1.02e-03
+  negative pivots: 1, smallest |pivot|/width 1.12e+06
+  CERTIFIED d=55 L1 l=2 free: at least 1 negative direction(s); smallest sign/width ratio 1.12e+06

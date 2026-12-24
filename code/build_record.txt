@@ -1,0 +1,8 @@
+Compiler: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0 (x86_64)
+Flags: -std=c99 -Wall -Wextra -msse2 -mfpmath=sse -mno-fma -ffp-contract=off -frounding-math -fno-fast-math -fno-builtin -fexcess-precision=standard
+Disassembly audit (-O0 and -O2 for pos_cert.c, fail_cert.c, fem_cert.c, uniform_cert.c): FMA=0 hwsqrt=0 x87=0 libm=0
+Cases: 158 outputs, all CERTIFIED
+Comparison: -O0 == -O2 (158/158 byte-identical)
+-O0 a4a5de90cfb77d027500cdfed9f5b9b2086cd0dce950d92d5047f42a4868d2af
+-O2 a4a5de90cfb77d027500cdfed9f5b9b2086cd0dce950d92d5047f42a4868d2af
+Refusal tests (code/sabotage.sh): 18/18 caught (9 tests at -O0 and -O2)

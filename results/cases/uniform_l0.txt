@@ -1,0 +1,7 @@
+D0=90 l=0: E(D0) in [0.827570, 0.839841], s_bar = 0.604178, window a in [516,860]/1024
+  model eigenvalue 1 at d=D0: -0.0891285 (floating point, only used to choose h)
+  model eigenvalue 2 at d=D0: -0.0535469 (floating point, only used to choose h)
+  model eigenvalue 3 at d=D0: -0.0135202 (floating point, only used to choose h)
+  e in [0.000000, 0.000043]: pivot1 [-0.01079, -0.01029] pivot2 [-0.011633, -0.010884] pivot3 [-0.010125, -0.0091871]
+  e in [0.011068, 0.011111]: pivot1 [-0.0099432, -0.009463] pivot2 [-0.0076059, -0.0068948] pivot3 [-0.0022741, -0.0014107]
+  CERTIFIED for all d >= 90: L1 on degree l=0 has at least 3 negative direction(s) with compact support; smallest |pivot|/width 1.63

@@ -1,0 +1,32 @@
+{
+  "title": "The radial Merle-Raphaël Spectral Property holds exactly up to dimension 12",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/merle-raphael-nls-dimension-cutoff",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>The Spectral Property is the numerical hypothesis in the Merle-Raphaël proof of the log-log blow-up law for the mass-critical nonlinear Schrödinger equation. We prove that among dimensions d at least 2 its radial form holds exactly for d up to 12, and give a second, independent proof that the full property holds exactly for d up to 10, a threshold first proved in an anonymous preprint of 23 December 2026 (10.5281/zenodo.25575538). The proofs use interval arithmetic in finitely many dimensions and one estimate that is uniform in all large dimensions.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Nonlinear Schrödinger equation",
+    "mass-critical",
+    "log-log blow-up",
+    "ground state",
+    "spectral property",
+    "computer-assisted proof",
+    "interval arithmetic"
+  ],
+  "language": "eng"
+}

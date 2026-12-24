@@ -1,0 +1,4 @@
+d=25 ground state: u(0)=Q(0)^(4/d) in [0x1.918651afabdb3p+5, 0x1.918651afb359ap+5] ~ 50.1905854915925, width 2.18e-10
+  at R=11.2188: u in [0.3101,0.310102], p in [-2.3782,-2.3781], kappa=0.689898
+  F(0,R)+tail upper: F <= -0x1.5278f3e853fa7p+33 ~ -1.1357252e+10 (enclosure width 1.37e+08, tail <= 1.37e+08); M in [1.6409874e+10, 1.643123e+10]
+  CERTIFIED d=25 l=2 a=13/16 b=0/1 : F < 0, quotient F/M <= -0.6911991 ; |F|/(width+tail) = 41.4
