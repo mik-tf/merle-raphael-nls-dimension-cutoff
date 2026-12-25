@@ -2,7 +2,9 @@
 
 Michaël Perreault (ORCID 0009-0003-0017-7658), Independent researcher
 
-Version 1.0, 2026-12-24.
+Version 1.0.1, 2026-12-25.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25619369.svg)](https://doi.org/10.5281/zenodo.25619369)
 
 The Spectral Property is the numerical hypothesis in the Merle-Raphaël proof of the log-log blow-up law for the mass-critical nonlinear Schrödinger equation. The paper decides in which dimensions it is true.
 

@@ -2,7 +2,7 @@
 title: "The radial Merle-Raphaël Spectral Property holds exactly up to dimension 12"
 description: "For radial functions the Spectral Property behind the log-log blow-up law of the mass-critical nonlinear Schrödinger equation holds in dimensions 2 to 12 and in no higher dimension; for all functions the last dimension is 10. The proofs combine estimates uniform in the dimension with outward-rounded interval computation."
 author: "Michaël Perreault"
-date: "2026-12-24"
+date: "2026-12-25"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -28,7 +28,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Nonlinear Schrödinger equation, mass-critical, log-log blow-up, ground state, spectral property, computer-assisted proof, interval arithmetic.
 
-*Version 1.0, 2026-12-24. CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-25. DOI: [10.5281/zenodo.25619369](https://doi.org/10.5281/zenodo.25619369). CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -612,7 +612,7 @@ The failure limits one method of proof. For $d\ge11$, and for $d\ge13$ among rad
 
 # Code and data {#sec.code .unnumbered}
 
-The code and data are archived at https://github.com/mik-tf/merle-raphael-nls-dimension-cutoff; the archived DOI is added in version 1.0.1. The repository contains:
+The code and data are archived at https://github.com/mik-tf/merle-raphael-nls-dimension-cutoff (DOI: 10.5281/zenodo.25619369). The repository contains:
 
 - `code/uniform_cert.c`, the inequality on a compact set of Section [4](#sec.large);
 - `code/fail_cert.c` and `code/fem_cert.c`, the failure in single dimensions of Section [5](#sec.finite);
